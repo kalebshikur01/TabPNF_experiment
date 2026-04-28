@@ -1,0 +1,11 @@
+boto3
+sagemaker
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+matplotlib
+# jupyterlab
+python-dotenv
+shap
